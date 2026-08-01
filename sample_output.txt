@@ -1,0 +1,72 @@
+Welcome to the Course Enrollment System!
+
+===== Course Enrollment System =====
+1. Enroll Student
+2. View All Enrollments
+3. Drop Enrollment
+4. View Enrollments By Course
+5. Exit
+Enter your choice: Enter Student Name: Enter Course Name: Enter Course Code: Enter Semester: Enter Credits: Student enrolled successfully! Enrollment ID: 1
+
+===== Course Enrollment System =====
+1. Enroll Student
+2. View All Enrollments
+3. Drop Enrollment
+4. View Enrollments By Course
+5. Exit
+Enter your choice: Enter Student Name: Enter Course Name: Enter Course Code: Enter Semester: Enter Credits: Student enrolled successfully! Enrollment ID: 2
+
+===== Course Enrollment System =====
+1. Enroll Student
+2. View All Enrollments
+3. Drop Enrollment
+4. View Enrollments By Course
+5. Exit
+Enter your choice: 
+----- All Enrollments -----
+ID: 1 | Student: Mary Anne | Course: Data Structures | Code: CS201 | Semester: Fall 2026 | Credits: 4 | Status: Active
+ID: 2 | Student: Kevin Lee | Course: Operating Systems | Code: CS305 | Semester: Fall 2026 | Credits: 3 | Status: Active
+-----------------------------
+Total Active Enrollments: 1
+Latest Enrollment: MARY ANNE in Data Structures (CS201)
+
+===== Course Enrollment System =====
+1. Enroll Student
+2. View All Enrollments
+3. Drop Enrollment
+4. View Enrollments By Course
+5. Exit
+Enter your choice: Enter Course Name: 
+----- Enrollments for Data Structures -----
+ID: 1 | Student: Mary Anne | Code: CS201 | Semester: Fall 2026
+-----------------------------------
+
+===== Course Enrollment System =====
+1. Enroll Student
+2. View All Enrollments
+3. Drop Enrollment
+4. View Enrollments By Course
+5. Exit
+Enter your choice: Enter Enrollment ID to drop: Enrollment dropped successfully.
+
+===== Course Enrollment System =====
+1. Enroll Student
+2. View All Enrollments
+3. Drop Enrollment
+4. View Enrollments By Course
+5. Exit
+Enter your choice: 
+----- All Enrollments -----
+ID: 1 | Student: Mary Anne | Course: Data Structures | Code: CS201 | Semester: Fall 2026 | Credits: 4 | Status: Active
+ID: 2 | Student: Kevin Lee | Course: Operating Systems | Code: CS305 | Semester: Fall 2026 | Credits: 3 | Status: Dropped
+-----------------------------
+Total Active Enrollments: 0
+Latest Enrollment: MARY ANNE in Data Structures (CS201)
+
+===== Course Enrollment System =====
+1. Enroll Student
+2. View All Enrollments
+3. Drop Enrollment
+4. View Enrollments By Course
+5. Exit
+Enter your choice: Thank you for using Course Enrollment System.

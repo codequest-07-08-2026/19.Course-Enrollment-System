@@ -1,0 +1,19 @@
+1
+Mary Anne
+Data Structures
+CS201
+Fall 2026
+4
+1
+Kevin Lee
+Operating Systems
+CS305
+Fall 2026
+3
+2
+4
+Data Structures
+3
+2
+2
+5
